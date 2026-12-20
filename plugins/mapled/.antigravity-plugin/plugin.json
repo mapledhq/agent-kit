@@ -1,0 +1,21 @@
+{
+  "name": "mapled",
+  "displayName": "Mapled",
+  "description": "Connect a site built with AI to Mapled, a hosted headless CMS: the agent models the content, imports it, wires the site to read published content and verifies it. The owner edits everything in one panel.",
+  "version": "0.1.0",
+  "logo": "./assets/logo.png",
+  "author": {
+    "name": "Mapled",
+    "email": "support@mapled.io",
+    "url": "https://mapled.io"
+  },
+  "homepage": "https://mapled.io",
+  "repository": "https://github.com/mapledhq/agent-kit",
+  "license": "MIT",
+  "keywords": ["mapled", "cms", "headless-cms", "content"],
+  "suggestedPrompts": [
+    "Connect this site to Mapled",
+    "Add a Testimonials collection in Mapled and wire it into the home page",
+    "Check this site's Mapled integration"
+  ]
+}
