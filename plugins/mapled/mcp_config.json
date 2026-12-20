@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "mapled": {
+      "serverUrl": "https://api.mapled.io/mcp"
+    }
+  }
+}
