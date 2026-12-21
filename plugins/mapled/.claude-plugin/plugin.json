@@ -7,5 +7,16 @@
   },
   "homepage": "https://mapled.io",
   "license": "MIT",
-  "keywords": ["mapled", "cms", "headless-cms", "content"]
+  "keywords": [
+    "mapled",
+    "cms",
+    "headless-cms",
+    "content"
+  ],
+  "mcpServers": {
+    "mapled": {
+      "type": "http",
+      "url": "https://api.mapled.io/mcp"
+    }
+  }
 }
